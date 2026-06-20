@@ -1,0 +1,4 @@
+# Ana requirements.txt - Streamlit Cloud için
+streamlit
+google-generativeai
+python-dotenv
